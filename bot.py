@@ -27,8 +27,7 @@ import time
 
 # Load environment variables
 load_dotenv()
-TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-SENTINEL_KEY = os.getenv("SENTINEL_KEY")
+TOKEN = os.getenv("("SENTINEL_KEY")
 MAINTENANCE_TZ_NAME = os.getenv("MAINTENANCE_TIMEZONE", "Asia/Kuala_Lumpur")
 try:
     MAINTENANCE_HOUR = int(os.getenv("MAINTENANCE_HOUR", "8"))
